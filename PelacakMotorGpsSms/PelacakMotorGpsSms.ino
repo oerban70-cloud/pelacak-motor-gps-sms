@@ -1,5 +1,5 @@
 /*
- * Video YouTube (Short): https://youtube.com/shorts/<id-diisi-publisher-setelah-upload>
+ * Video YouTube (Short): https://youtube.com/shorts/Ved8D3_1kGM
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  *
  * PELACAK MOTOR GPS + SMS — ESP32 + NEO-6M + SIM800L (TANPA LAYAR)
