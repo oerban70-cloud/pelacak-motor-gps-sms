@@ -6,8 +6,8 @@ pemilik lewat SMS** berisi tautan Google Maps. Ini perbaikan konsep lama
 yang hanya menampilkan koordinat di OLED di motor — pemilik tidak menerima
 apa-apa saat motor hilang.
 
-Video YouTube: link menyusul setelah upload (channel
-[Sagalana](https://www.youtube.com/@sagalana8347)).
+Video YouTube (Short): https://youtube.com/shorts/Ved8D3_1kGM
+(channel [Sagalana](https://www.youtube.com/@sagalana8347)).
 
 ## Fitur
 - SMS `LOKASI` → dibalas tautan peta + kecepatan.
