@@ -7,6 +7,7 @@ yang hanya menampilkan koordinat di OLED di motor — pemilik tidak menerima
 apa-apa saat motor hilang.
 
 Video YouTube (Short): https://youtube.com/shorts/Ved8D3_1kGM
+Video tutorial lengkap: https://www.youtube.com/watch?v=B8pgPYBFQBg
 (channel [Sagalana](https://www.youtube.com/@sagalana8347)).
 
 ## Fitur
