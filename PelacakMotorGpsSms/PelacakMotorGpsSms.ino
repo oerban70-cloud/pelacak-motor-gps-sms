@@ -1,5 +1,6 @@
 /*
  * Video YouTube (Short): https://youtube.com/shorts/Ved8D3_1kGM
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=B8pgPYBFQBg
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  *
  * PELACAK MOTOR GPS + SMS — ESP32 + NEO-6M + SIM800L (TANPA LAYAR)
@@ -25,7 +26,7 @@
  *           (JANGAN 5V, JANGAN pin 3V3 ESP32), GND bersama,
  *           kapasitor 1000uF di VCC-GND modul
  *   SW-420  DO -> GPIO33 (bangun dari deep sleep saat motor digoyang)
- *   Relay   IN <- GPIO25, VCC 5V, GND; COM/NO seri di jalur pengapian
+ *   Relay   IN <- GPIO25, VCC 5V, GND; COM/NC seri di jalur pengapian (normal tersambung)
  *   LED     GPIO2 seri 220 ohm (penanda di dalam kotak, bukan layar)
  *   Daya    Aki 12V -> buck 5V; 18650 + TP4056 + boost 5V cadangan
  *           lewat dioda OR; buck 5V -> 4,0V khusus SIM800L
